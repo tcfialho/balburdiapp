@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🍺 **BALBÚRDIA APP**
 
-## Getting Started
+> **"Aqui é Balbúrdia Porra!®"**
 
-First, run the development server:
+Aplicativo mobile para a cervejaria **Balbúrdia** desenvolvido em React Native com Expo. Combina sistema de pagamento digital com rede social focada em eventos e cardápio.
 
+## 🚀 **Como executar**
+
+### Pré-requisitos
+- Node.js instalado
+- Expo CLI (`npm install -g expo-cli`)
+
+### Instalação
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Executar
+```bash
+# Web
+npm run web
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Android
+npm run android
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# iOS (macOS apenas)
+npm run ios
+```
 
-## Learn More
+## 📱 **Funcionalidades**
 
-To learn more about Next.js, take a look at the following resources:
+### ✨ **Principais**
+- **Login biométrico** com impressão digital
+- **Sistema de pagamento** via QR Code
+- **Recarga de saldo** (PIX, Cartão de Crédito/Débito)
+- **Feed de eventos** com interações sociais
+- **Cardápio digital** com cervejas artesanais
+- **Programação semanal** + eventos especiais
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🎯 **Navegação**
+- **Home**: Feed principal com eventos da semana
+- **Eventos**: Programação completa + eventos especiais
+- **Cardápio**: Cervejas artesanais e pratos
+- **Cartão**: QR Code para pagamento
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎨 **Design System**
 
-## Deploy on Vercel
+### **Cores**
+- **Primária**: `#000000` (Preto)
+- **Secundária**: `#1F1F1F` → `#374151` (Gradiente cinza)
+- **Destaque**: `#FDE047` → `#FB923C` (Gradiente amarelo-laranja)
+- **Sucesso**: `#10B981` (Verde)
+- **Erro**: `#EF4444` (Vermelho)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### **Componentes**
+- Cards com bordas arredondadas (12px)
+- Botões com gradiente e hover scale
+- Bottom navigation fixo
+- Typography responsiva
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📋 **Estrutura do Projeto**
+
+```
+BalburdiaApp/
+├── screens/           # Telas principais
+│   ├── LoginScreen.tsx
+│   ├── HomeScreen.tsx
+│   ├── EventsScreen.tsx
+│   ├── MenuScreen.tsx
+│   ├── CardScreen.tsx
+│   └── RechargeScreen.tsx
+├── components/        # Componentes reutilizáveis
+│   ├── GradientButton.tsx
+│   ├── EventCard.tsx
+│   └── MenuItemCard.tsx
+├── types/            # Definições TypeScript
+├── constants/        # Dados mock e configurações
+└── App.tsx          # Componente principal
+```
+
+## 📊 **Dados Mock**
+
+### **Eventos da Semana**
+- Segunda: Noite do Chopp (Grátis)
+- Terça: Acústico c/ João Silva (R$ 15)
+- Quarta: Quiz Night (Grátis)
+- Quinta: Rock Nacional (R$ 20)
+- Sexta: Banda Cover Beatles (R$ 25)
+- Sábado: DJ Eletrônico (R$ 30)
+- Domingo: Roda de Samba (R$ 18)
+
+### **Eventos Especiais**
+- Festival de Cervejas Especiais
+- Feijoada da Balbúrdia
+- Festa Junina
+- Costelada
+
+### **Cardápio**
+- **Cervejas**: IPA, Pilsen, Stout, Weiss
+- **Pratos**: Hambúrguer Balbúrdia, Petiscos variados
+
+## 🔧 **Tecnologias**
+
+- **React Native** + **Expo**
+- **TypeScript**
+- **React Navigation**
+- **Expo Linear Gradient**
+- **Safe Area Context**
+- **Vector Icons**
+
+## 🎯 **Próximas Features**
+
+- [ ] Integração com API real
+- [ ] Notificações push
+- [ ] Sistema de reservas
+- [ ] Chat entre usuários
+- [ ] Avaliações e reviews
+- [ ] Programa de fidelidade
+- [ ] Integração com redes sociais
+
+---
+
+**Desenvolvido para a Cervejaria Balbúrdia** 🍺
+*Onde cada momento é uma balbúrdia!* 
